@@ -4,3 +4,6 @@ node_modules/
 .env
 .env.local
 .DS_Store
+
+# requests saved while running locally
+/data/requests.csv*
